@@ -1,0 +1,25 @@
+# Obsidian system folders
+.obsidian/
+.obsidian-workspace.json
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Audio memo temp files (念のため)
+*.wav
+*.mp3
+*.m4a
+*.tmp
+
+# Markdown drafts
+Untitled*.md
+
+# Logs and backups
+*.log
+*.bak
+
+# Python/PowerShell artifacts
+__pycache__/
+*.pyc
+*.ps1~
